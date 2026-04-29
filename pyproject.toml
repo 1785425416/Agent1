@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "demand-insight-agent"
+version = "0.1.0"
+description = "A multi-agent workflow that turns raw feedback into pain points, PRD, prototype plan, and QA cases."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "Your Name" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+demand-insight-agent = "demand_insight_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
